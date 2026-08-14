@@ -1,0 +1,6 @@
+{
+  "name": "RaviPredict",
+  "description": "Aviator statistical odds analyzer, crash rounds tracker with Madagascar time sync, Excel export, and virtual sports probability calculator",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
